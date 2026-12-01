@@ -187,8 +187,8 @@
       var links = [];
       if (PS.contact) {
         links.push('<a class="ps-btn ps-btn--secondary" href="mailto:' + PS.contact.email + "?subject=" + encodeURIComponent(PS.contact.subject) + "&body=" + encodeURIComponent(text) + '">' + T.viaEmail + "</a>");
-        links.push('<a class="ps-btn ps-btn--secondary" href="viber://chat?number=' + encodeURIComponent(PS.contact.phoneIntl) + "&draft=" + encodeURIComponent(text) + '">' + T.viaViber + "</a>");
-        links.push('<a class="ps-btn ps-btn--secondary" href="https://wa.me/' + PS.contact.phoneDigits + "?text=" + encodeURIComponent(text) + '" rel="noopener">' + T.viaWhatsapp + "</a>");
+        if (PS.contact.phoneDigits) links.push('<a class="ps-btn ps-btn--secondary" href="viber://chat?number=' + encodeURIComponent(PS.contact.phoneIntl) + "&draft=" + encodeURIComponent(text) + '">' + T.viaViber + "</a>");
+        if (PS.contact.phoneDigits) links.push('<a class="ps-btn ps-btn--secondary" href="https://wa.me/' + PS.contact.phoneDigits + "?text=" + encodeURIComponent(text) + '" rel="noopener">' + T.viaWhatsapp + "</a>");
       }
       fb.innerHTML = links.join(""); fb.classList.add("is-on");
     };
