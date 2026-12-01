@@ -1,45 +1,25 @@
-# NORMA S.A. — Landing Page
+# NORMA S.A. — evros-mreja.com
 
-React + Vite + Tailwind CSS, στυλιζαρισμένο σύμφωνα με τα screenshots του
-πραγματικού evros-mreja.com: σκούρο navy + teal accent, serif τυπογραφία
-(Playfair Display) για τίτλους, καθαρή sans-serif (Inter) για κείμενο.
+Στατικό site (BG/EN) βασισμένο στο «Πρότυπο Site». Hosting: **Cloudflare Workers (static assets)**.
 
-## Sections
+## Δομή
+- `_build/` — generator (`build.mjs`), περιεχόμενο (`site.config.mjs`, `ui.mjs`, `photos.mjs`, `data/`), CSS/JS πηγές.
+- `worker/index.js` — redirects γλώσσας, clean URLs, headers, `/api/contact`.
+- `bg/`, `en/`, `assets/`, `photos/`, `media/` — παραγόμενα αρχεία (committed).
 
-- **Header** — sticky navbar, λογότυπο "N" badge, mobile menu
-- **Hero** — full-height, κεντραρισμένο, teal eyebrow + serif heading
-- **About** — "Ποιότητα & Αξιοπιστία" με 4 animated stat cards (μετρούν
-  από το 0 όταν μπαίνουν στην οθόνη)
-- **Products** — σκούρο navy section, grid καρτών προϊόντων
-- **Contact** — στοιχεία επικοινωνίας + social icons + Google Maps embed
-- **Footer** — minimal, σκούρο navy
-
-## Πώς να το τρέξεις
-
-```bash
-npm install
-npm run dev
+## Build
 ```
-
-Άνοιξε το `http://localhost:5173`.
-
-## Τι πρέπει να αλλάξεις πριν το ανεβάσεις live
-
-- [ ] **Εικόνες**: βάλε πραγματικές φωτογραφίες στο `public/images/`
-      (φωτογραφία κτιρίου για το hero background, φωτογραφίες προϊόντων
-      στο Products.jsx)
-- [ ] **Hero background**: στο `Hero.jsx`, αντικατέστησε το
-      `backgroundImage` gradient με `url('/images/hero-bg.jpg')`
-- [ ] **Στοιχεία επικοινωνίας**: τηλέφωνο/email/διεύθυνση στο
-      `ContactForm.jsx`
-- [ ] **Social links**: βάλε τα πραγματικά links στο `ContactForm.jsx`
-- [ ] **Χάρτης**: άλλαξε το query στο Google Maps iframe με την
-      ακριβή τοποθεσία σου
+npm run build          # DEMO (noindex, Disallow: /)
+npm run build:final    # SITE_URL=https://www.evros-mreja.com DEMO=0
+npm run dev            # τοπικός server στο :8787
+```
 
 ## Deploy
+`npx wrangler deploy` (ή σύνδεση του repo στο Cloudflare Workers Builds).
+Φόρμα επικοινωνίας: Cloudflare `send_email` binding — επαλήθευσε το `MAIL_TO` στο Email Routing και όρισε `MAIL_FROM` σε domain του λογαριασμού. Χωρίς ρύθμιση το API επιστρέφει 503 και η φόρμα δείχνει τα εναλλακτικά κουμπιά.
 
-```bash
-npm run build
-```
-
-Ανέβασε τον φάκελο `dist/` σε **Vercel**, **Netlify** ή **Railway**.
+## Πριν την παραγωγή
+- Έλεγχος επωνυμίας, κειμένου πολιτικής απορρήτου και χάρτη (Business Profile).
+- Επιβεβαίωση του βήματος «Μπροστά/Στόχος» στο χρονολόγιο.
+- Λείπουν ώρες λειτουργίας, geo, ΤΚ (δεν έχουν δηλωθεί).
+- `npm run build:final`, μετά Search Console + sitemap.

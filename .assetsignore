@@ -1,0 +1,13 @@
+# Τα παρακάτω ΔΕΝ ανεβαίνουν ως public assets (αλλιώς το deploy αποτυγχάνει για αρχείο >25 MiB / διαρρέει ιδιωτικά)
+.git
+.github
+_private
+_build
+worker
+node_modules
+*.md
+wrangler.jsonc
+package.json
+package-lock.json
+.assetsignore
+.gitignore

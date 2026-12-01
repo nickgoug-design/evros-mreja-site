@@ -1,0 +1,1761 @@
+[
+ {
+  "code": "01",
+  "groupKey": "mesh",
+  "title": "Welded Wire Mesh",
+  "desc": "Electrowelded wire mesh in rolls - full range of mesh sizes, heights and wire diameters.",
+  "images": [
+   "product-04",
+   "pontarista-1",
+   "pontarista-2",
+   "pontarista-3",
+   "pontarista-4"
+  ],
+  "variants": [
+   {
+    "name": "Welded  60×100 mm (Ø 3.00/2.40)",
+    "subtitle": "Galvanized, 20m roll",
+    "specs": [
+     [
+      "Mesh",
+      "60×100 mm"
+     ],
+     [
+      "Wire",
+      "Ø 3.00 / 2.40 mm"
+     ],
+     [
+      "Roll length",
+      "20m"
+     ],
+     [
+      "Heights",
+      "1.00 – 1.20 – 1.50 – 1.80 – 2.00 m"
+     ]
+    ]
+   },
+   {
+    "name": "Welded  60×100 mm (Ø 2.70/2.40)",
+    "subtitle": "Galvanized, 20m roll",
+    "specs": [
+     [
+      "Mesh",
+      "60×100 mm"
+     ],
+     [
+      "Wire",
+      "Ø 2.70 / 2.40 mm"
+     ],
+     [
+      "Roll length",
+      "20m"
+     ],
+     [
+      "Heights",
+      "1.00 – 1.20 – 1.50 – 1.80 – 2.00 m"
+     ]
+    ]
+   },
+   {
+    "name": "Welded  60×100 mm (Ø 2.70/2.20)",
+    "subtitle": "Galvanized, 20m roll",
+    "specs": [
+     [
+      "Mesh",
+      "60×100 mm"
+     ],
+     [
+      "Wire",
+      "Ø 2.70 / 2.20 mm"
+     ],
+     [
+      "Roll length",
+      "20m"
+     ],
+     [
+      "Heights",
+      "1.00 – 1.20 – 1.50 – 1.80 – 2.00 m"
+     ]
+    ]
+   },
+   {
+    "name": "Welded  60×100 mm (Ø 2.40/2.20)",
+    "subtitle": "Galvanized, 20m roll",
+    "specs": [
+     [
+      "Mesh",
+      "60×100 mm"
+     ],
+     [
+      "Wire",
+      "Ø 2.40 / 2.20 mm"
+     ],
+     [
+      "Roll length",
+      "20m"
+     ],
+     [
+      "Heights",
+      "1.00 – 1.20 – 1.50 – 1.80 – 2.00 m"
+     ]
+    ]
+   },
+   {
+    "name": "Welded  60×100 mm (Ø 2.20/2.20)",
+    "subtitle": "Galvanized, 20m roll",
+    "specs": [
+     [
+      "Mesh",
+      "60×100 mm"
+     ],
+     [
+      "Wire",
+      "Ø 2.20 / 2.20 mm"
+     ],
+     [
+      "Roll length",
+      "20m"
+     ],
+     [
+      "Heights",
+      "1.00 – 1.20 – 1.50 – 1.80 – 2.00 m"
+     ]
+    ]
+   },
+   {
+    "name": "Welded  60×100 mm (Ø 2.20/2.00)",
+    "subtitle": "Galvanized, 20m roll",
+    "specs": [
+     [
+      "Mesh",
+      "60×100 mm"
+     ],
+     [
+      "Wire",
+      "Ø 2.20 / 2.00 mm"
+     ],
+     [
+      "Roll length",
+      "20m"
+     ],
+     [
+      "Heights",
+      "1.00 – 1.20 – 1.50 – 1.80 – 2.00 m"
+     ]
+    ]
+   },
+   {
+    "name": "Welded  50×50 mm (Ø 2.00)",
+    "subtitle": "Galvanized, 25m roll",
+    "specs": [
+     [
+      "Mesh",
+      "50×50 mm"
+     ],
+     [
+      "Wire",
+      "Ø 2.00 / 2.00 mm"
+     ],
+     [
+      "Roll length",
+      "25m"
+     ],
+     [
+      "Heights",
+      "1.00 – 1.20 – 1.50 – 1.80 – 2.00 m"
+     ]
+    ]
+   },
+   {
+    "name": "Welded  50×50 mm (Ø 1.80)",
+    "subtitle": "Galvanized, 25m roll",
+    "specs": [
+     [
+      "Mesh",
+      "50×50 mm"
+     ],
+     [
+      "Wire",
+      "Ø 1.80 / 1.80 mm"
+     ],
+     [
+      "Roll length",
+      "25m"
+     ],
+     [
+      "Heights",
+      "1.00 – 1.20 – 1.50 – 1.80 – 2.00 m"
+     ]
+    ]
+   },
+   {
+    "name": "Welded  50×75 mm (Ø 2.00)",
+    "subtitle": "Galvanized, 25m roll",
+    "specs": [
+     [
+      "Mesh",
+      "50×75 mm"
+     ],
+     [
+      "Wire",
+      "Ø 2.00 / 2.00 mm"
+     ],
+     [
+      "Roll length",
+      "25m"
+     ],
+     [
+      "Heights",
+      "1.00 – 1.20 – 1.50 – 1.80 – 2.00 m"
+     ]
+    ]
+   },
+   {
+    "name": "Welded  50×75 mm (Ø 1.80)",
+    "subtitle": "Galvanized, 25m roll",
+    "specs": [
+     [
+      "Mesh",
+      "50×75 mm"
+     ],
+     [
+      "Wire",
+      "Ø 1.80 / 1.80 mm"
+     ],
+     [
+      "Roll length",
+      "25m"
+     ],
+     [
+      "Heights",
+      "1.00 – 1.20 – 1.50 – 1.80 – 2.00 m"
+     ]
+    ]
+   },
+   {
+    "name": "Welded  60×100 mm (Ø 1.80)",
+    "subtitle": "Galvanized, 25m roll",
+    "specs": [
+     [
+      "Mesh",
+      "60×100 mm"
+     ],
+     [
+      "Wire",
+      "Ø 1.80 / 1.80 mm"
+     ],
+     [
+      "Roll length",
+      "25m"
+     ],
+     [
+      "Heights",
+      "1.00 – 1.20 – 1.50 – 1.80 – 2.00 m"
+     ]
+    ]
+   },
+   {
+    "name": "Welded  PVC 50×100 mm (Ø 2.50)",
+    "subtitle": "PVC-coated RAL 6005 (green), 25mroll",
+    "specs": [
+     [
+      "Mesh",
+      "50×100 mm"
+     ],
+     [
+      "Wire",
+      "Ø 2.50 mm PVC"
+     ],
+     [
+      "Color",
+      "RAL 6005"
+     ],
+     [
+      "Roll length",
+      "25m"
+     ],
+     [
+      "Heights",
+      "1.00 – 1.20 – 1.50 – 1.80 – 2.00 m"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "code": "02",
+  "groupKey": "mesh",
+  "title": "Chain-Link Wire Mesh",
+  "desc": "Chain-link wire mesh in rolls, galvanized or PVC coated. Series «EVROS 1».",
+  "images": [
+   "product-01",
+   "diktyota-1",
+   "diktyota-2",
+   "diktyota-3"
+  ],
+  "variants": [
+   {
+    "name": "No 10 – Ø 1.5 mm",
+    "subtitle": "Grid 40×40 mm, 25m roll",
+    "specs": [
+     [
+      "Wire diameter",
+      "1.5 mm"
+     ],
+     [
+      "Mesh size",
+      "40×40 mm"
+     ],
+     [
+      "Roll length",
+      "25m"
+     ],
+     [
+      "Roll height",
+      "1.00 – 1.20 – 1.50 – 1.80 – 2.00 m"
+     ]
+    ]
+   },
+   {
+    "name": "No 12 – Ø 1.8 mm",
+    "subtitle": "Grid 40×40 / 50×50 / 55×55 / 65×65 mm, 25m roll",
+    "specs": [
+     [
+      "Wire diameter",
+      "1.8 mm"
+     ],
+     [
+      "Mesh size",
+      "40×40 – 50×50 – 55×55 – 65×65 mm"
+     ],
+     [
+      "Roll length",
+      "25m"
+     ],
+     [
+      "Roll height",
+      "1.00 – 1.20 – 1.50 – 1.80 – 2.00 m"
+     ]
+    ]
+   },
+   {
+    "name": "No 13 – Ø 2.0 mm",
+    "subtitle": "Grid 40×40 / 50×50 / 55×55 / 65×65 mm, 25m roll",
+    "specs": [
+     [
+      "Wire diameter",
+      "2.0 mm"
+     ],
+     [
+      "Mesh size",
+      "40×40 – 50×50 – 55×55 – 65×65 mm"
+     ],
+     [
+      "Roll length",
+      "25m"
+     ],
+     [
+      "Roll height",
+      "1.00 – 1.20 – 1.50 – 1.80 – 2.00 m"
+     ]
+    ]
+   },
+   {
+    "name": "No 14 – Ø 2.2 mm",
+    "subtitle": "Grid 40×40 / 50×50 / 55×55 / 65×65 mm, 20m roll",
+    "specs": [
+     [
+      "Wire diameter",
+      "2.2 mm"
+     ],
+     [
+      "Mesh size",
+      "40×40 – 50×50 – 55×55 – 65×65 mm"
+     ],
+     [
+      "Roll length",
+      "20m"
+     ],
+     [
+      "Roll height",
+      "1.00 – 1.20 – 1.50 – 1.80 – 2.00 m"
+     ]
+    ]
+   },
+   {
+    "name": "No 15 – Ø 2.4 mm",
+    "subtitle": "Grid 40×40 / 50×50 / 55×55 / 65×65 mm, 20m roll",
+    "specs": [
+     [
+      "Wire diameter",
+      "2.4 mm"
+     ],
+     [
+      "Mesh size",
+      "40×40 – 50×50 – 55×55 – 65×65 mm"
+     ],
+     [
+      "Roll length",
+      "20m"
+     ],
+     [
+      "Roll height",
+      "1.00 – 1.20 – 1.50 – 1.80 – 2.00 m"
+     ]
+    ]
+   },
+   {
+    "name": "No 17 – Ø 3.0 mm",
+    "subtitle": "Grid 50×50 / 55×55 / 65×65 mm, 10m roll",
+    "specs": [
+     [
+      "Wire diameter",
+      "3.0 mm"
+     ],
+     [
+      "Mesh size",
+      "50×50 – 55×55 – 65×65 mm"
+     ],
+     [
+      "Roll length",
+      "10m"
+     ],
+     [
+      "Roll height",
+      "1.00 – 1.20 – 1.50 – 1.80 – 2.00 m"
+     ]
+    ]
+   },
+   {
+    "name": "PVC-Coated – Ø 2.60 mm",
+    "subtitle": "Grid 55×55 mm, 20m roll",
+    "specs": [
+     [
+      "Wire diameter",
+      "2.60 mm"
+     ],
+     [
+      "Mesh size",
+      "55×55 mm"
+     ],
+     [
+      "Roll length",
+      "20m"
+     ],
+     [
+      "Roll height",
+      "1.00 – 1.20 – 1.50 – 1.80 – 2.00 m"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "code": "03",
+  "groupKey": "mesh",
+  "title": "Galvanized Mesh Sheets",
+  "desc": "Welded galvanized mesh in sheets, 50 pcs/bundle.",
+  "images": [
+   "panel-galvanized-1",
+   "panel-galvanized-3"
+  ],
+  "variants": [
+   {
+    "name": "Sheet Ø 3.00 mm",
+    "subtitle": "Galvanized, 50 pcs/bundle",
+    "specs": [
+     [
+      "Wire thickness",
+      "3.00 mm"
+     ],
+     [
+      "Dimensions",
+      "2.00×5.00 m | 1.50×5.00 m"
+     ],
+     [
+      "Pieces/bundle",
+      "50"
+     ]
+    ]
+   },
+   {
+    "name": "Sheet Ø 3.50 mm",
+    "subtitle": "Galvanized, 50 pcs/bundle",
+    "specs": [
+     [
+      "Wire thickness",
+      "3.50 mm"
+     ],
+     [
+      "Dimensions",
+      "2.00×5.00 m | 1.50×5.00 m"
+     ],
+     [
+      "Pieces/bundle",
+      "50"
+     ]
+    ]
+   },
+   {
+    "name": "Sheet Ø 4.00 mm",
+    "subtitle": "Galvanized, 50 pcs/bundle",
+    "specs": [
+     [
+      "Wire thickness",
+      "4.00 mm"
+     ],
+     [
+      "Dimensions",
+      "2.00×5.00 m | 1.50×5.00 m"
+     ],
+     [
+      "Pieces/bundle",
+      "50"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "code": "04",
+  "groupKey": "mesh",
+  "title": "NORMA Panel – Powder-Coated & Galvanized",
+  "desc": "Galvanized and PVC-coated mesh in 2.50m panel sheets.",
+  "tagline": "Colors: RAL 6005 (green), 7043 (dark grey), 7045 (light grey).",
+  "images": [
+   "product-02",
+   "norma-panel-1",
+   "norma-panel-2",
+   "norma-panel-3",
+   "norma-panel-5",
+   "norma-panel-4",
+   "panel-diagram-50x100",
+   "panel-diagram-55x200",
+   "panel-diagram-70x200"
+  ],
+  "variants": [
+   {
+    "name": "NORMA Panel PVC 50×100",
+    "subtitle": "Galvanized + PVC-coated, Ø 4.20 mm",
+    "specs": [
+     [
+      "Wire diameter",
+      "4.20 mm"
+     ],
+     [
+      "Mesh",
+      "50×100 mm"
+     ],
+     [
+      "Dimensions (H×L)",
+      "1.00×2.50 | 1.20×2.50 | 1.50×2.50 | 1.76×2.50 | 1.96×2.50 m"
+     ],
+     [
+      "RAL colors",
+      "6005 – 7043 – 7045"
+     ]
+    ]
+   },
+   {
+    "name": "Galvanized Panel 50×100",
+    "subtitle": "Galvanized, unpainted, Ø 4.00 mm",
+    "specs": [
+     [
+      "Wire diameter",
+      "4.00 mm"
+     ],
+     [
+      "Mesh",
+      "50×100 mm"
+     ],
+     [
+      "Dimensions (H×L)",
+      "1.00×2.50 | 1.20×2.50 | 1.50×2.50 | 1.76×2.50 | 1.96×2.50 m"
+     ]
+    ]
+   },
+   {
+    "name": "NORMA Panel PVC 55×200",
+    "subtitle": "Galvanized + PVC-coated, Ø 4.20 mm",
+    "specs": [
+     [
+      "Wire diameter",
+      "4.20 mm"
+     ],
+     [
+      "Mesh",
+      "(55×100) + (55×200) mm"
+     ],
+     [
+      "Dimensions (H×L)",
+      "1.00×2.50 | 1.20×2.50 | 1.50×2.50 | 1.76×2.50 | 1.96×2.50 m"
+     ],
+     [
+      "RAL colors",
+      "6005 – 7043 – 7045"
+     ]
+    ]
+   },
+   {
+    "name": "Galvanized Panel 55×200",
+    "subtitle": "Galvanized, unpainted, Ø 4.00 mm",
+    "specs": [
+     [
+      "Wire diameter",
+      "4.00 mm"
+     ],
+     [
+      "Mesh",
+      "(55×100) + (55×200) mm"
+     ],
+     [
+      "Dimensions (H×L)",
+      "1.00×2.50 | 1.20×2.50 | 1.50×2.50 | 1.76×2.50 | 1.96×2.50 m"
+     ]
+    ]
+   },
+   {
+    "name": "NORMA Panel PVC 70×200",
+    "subtitle": "Galvanized + PVC-coated, Ø 4.20 mm",
+    "specs": [
+     [
+      "Wire diameter",
+      "4.20 mm"
+     ],
+     [
+      "Mesh",
+      "(70×100) + (70×200) mm"
+     ],
+     [
+      "Dimensions (H×L)",
+      "1.00×2.50 | 1.20×2.50 | 1.50×2.50 | 1.76×2.50 | 1.96×2.50 m"
+     ],
+     [
+      "RAL colors",
+      "6005 – 7043 – 7045"
+     ]
+    ]
+   },
+   {
+    "name": "Galvanized Panel 70×200",
+    "subtitle": "Galvanized, unpainted, Ø 4.00 mm",
+    "specs": [
+     [
+      "Wire diameter",
+      "4.00 mm"
+     ],
+     [
+      "Mesh",
+      "(70×100) + (70×200) mm"
+     ],
+     [
+      "Dimensions (H×L)",
+      "1.00×2.50 | 1.20×2.50 | 1.50×2.50 | 1.76×2.50 | 1.96×2.50 m"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "code": "05",
+  "groupKey": "mesh",
+  "title": "Hexagonal Wire Mesh",
+  "desc": "Classic hexagonal mesh for poultry farms, gardens and light fencing.",
+  "images": [
+   "hexagonal-1"
+  ],
+  "variants": [
+   {
+    "name": "No 2.5 – Ø 0.70 mm – Grid 1/2\"",
+    "subtitle": "Galvanized, 25m roll",
+    "specs": [
+     [
+      "Wire diameter",
+      "0.70 mm"
+     ],
+     [
+      "Mesh",
+      "1/2\" (13 mm)"
+     ],
+     [
+      "Roll length",
+      "25m"
+     ],
+     [
+      "Roll height",
+      "0.80 – 1.00 – 1.20 – 1.50 m"
+     ]
+    ]
+   },
+   {
+    "name": "No 4 – Ø 0.90 mm – Grid 1\"",
+    "subtitle": "Galvanized, 50m roll",
+    "specs": [
+     [
+      "Wire diameter",
+      "0.90 mm"
+     ],
+     [
+      "Mesh",
+      "1\" (25 mm)"
+     ],
+     [
+      "Roll length",
+      "50m"
+     ],
+     [
+      "Roll height",
+      "0.80 – 1.00 – 1.20 – 1.50 m"
+     ]
+    ]
+   },
+   {
+    "name": "No 4 – Ø 0.90 mm – Grid 2\"",
+    "subtitle": "Galvanized, 50m roll",
+    "specs": [
+     [
+      "Wire diameter",
+      "0.90 mm"
+     ],
+     [
+      "Mesh",
+      "2\" (50 mm)"
+     ],
+     [
+      "Roll length",
+      "50m"
+     ],
+     [
+      "Roll height",
+      "0.80 – 1.00 – 1.20 – 1.50 m"
+     ]
+    ]
+   },
+   {
+    "name": "No 2.5 – Ø 0.60 mm – Grid 1/2\" (light)",
+    "subtitle": "Galvanized, 20m roll",
+    "specs": [
+     [
+      "Wire diameter",
+      "0.60 mm"
+     ],
+     [
+      "Mesh",
+      "1/2\" (13 mm)"
+     ],
+     [
+      "Roll length",
+      "20m "
+     ],
+     [
+      "Roll height",
+      "0.80 – 1.00 – 1.20 – 1.50 m"
+     ]
+    ]
+   },
+   {
+    "name": "No 4 – Ø 0.60 mm – Grid 1\" (light)",
+    "subtitle": "Galvanized, 20m roll",
+    "specs": [
+     [
+      "Wire diameter",
+      "0.60 mm"
+     ],
+     [
+      "Mesh",
+      "1\" (25 mm)"
+     ],
+     [
+      "Roll length",
+      "20m"
+     ],
+     [
+      "Roll height",
+      "0.80 – 1.00 – 1.20 – 1.50 m"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "code": "06",
+  "groupKey": "security",
+  "title": "Barbed Wire",
+  "desc": "Galvanized barbed wire in 50m or 100m rolls.",
+  "images": [
+   "product-03"
+  ],
+  "variants": [
+   {
+    "name": "No 11/4 – Ø 1.60 mm",
+    "subtitle": "100m roll",
+    "specs": [
+     [
+      "Wire thickness",
+      "1.60 mm"
+     ],
+     [
+      "Roll length",
+      "100m"
+     ]
+    ]
+   },
+   {
+    "name": "No 12/4 – Ø 1.80 mm",
+    "subtitle": "50m or 100m roll",
+    "specs": [
+     [
+      "Wire thickness",
+      "1.80 mm"
+     ],
+     [
+      "Roll length",
+      "50m | 100m"
+     ]
+    ]
+   },
+   {
+    "name": "No 13/4 – Ø 2.00 mm",
+    "subtitle": "50m or 100m roll",
+    "specs": [
+     [
+      "Wire thickness",
+      "2.00 mm"
+     ],
+     [
+      "Roll length",
+      "50m | 100m"
+     ]
+    ]
+   },
+   {
+    "name": "No 14/4 – Ø 2.20 mm",
+    "subtitle": "50m or 100m roll",
+    "specs": [
+     [
+      "Wire thickness",
+      "2.20 mm"
+     ],
+     [
+      "Roll length",
+      "50m | 100m"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "code": "07",
+  "groupKey": "security",
+  "title": "Concertina Wire (NATO Type)",
+  "desc": "NATO-type security concertina wire, galvanized.",
+  "images": [
+   "concertina-1"
+  ],
+  "variants": [
+   {
+    "name": "Concertina Ø 200 mm",
+    "subtitle": "56 coils, 12m extension",
+    "specs": [
+     [
+      "Roll diameter",
+      "200 mm"
+     ],
+     [
+      "Coils",
+      "56"
+     ],
+     [
+      "Opening",
+      "12m"
+     ],
+     [
+      "Blade diameter/opening",
+      "150 mm"
+     ]
+    ]
+   },
+   {
+    "name": "Concertina Ø 300 mm",
+    "subtitle": "56 coils, 6m extension",
+    "specs": [
+     [
+      "Roll diameter",
+      "300 mm"
+     ],
+     [
+      "Coils",
+      "56"
+     ],
+     [
+      "Opening",
+      "6m"
+     ],
+     [
+      "Blade diameter/opening",
+      "200 mm"
+     ]
+    ]
+   },
+   {
+    "name": "Concertina Ø 500 mm",
+    "subtitle": "56 coils, 8m extension, ~7 kg",
+    "specs": [
+     [
+      "Roll diameter",
+      "500 mm"
+     ],
+     [
+      "Coils",
+      "56"
+     ],
+     [
+      "Opening",
+      "8m"
+     ],
+     [
+      "Blade diameter/opening",
+      "400 mm"
+     ],
+     [
+      "Roll weight",
+      "~7 kg"
+     ]
+    ]
+   },
+   {
+    "name": "Concertina Ø 950 mm",
+    "subtitle": "56 coils, 13m extension, ~14 kg",
+    "specs": [
+     [
+      "Roll diameter",
+      "950 mm"
+     ],
+     [
+      "Coils",
+      "56"
+     ],
+     [
+      "Opening",
+      "13m"
+     ],
+     [
+      "Blade diameter/opening",
+      "800 mm"
+     ],
+     [
+      "Roll weight",
+      "~14 kg"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "code": "08",
+  "groupKey": "materials",
+  "title": "Wires",
+  "desc": "Galvanized, black, straight, baling wire - for every use.",
+  "images": [
+   "wire-1"
+  ],
+  "variants": [
+   {
+    "name": "Hot-dip galvanized wire",
+    "subtitle": "In coils, full range of diameters",
+    "specs": [
+     [
+      "Diameter",
+      "0.90 – 1.20 – 1.50 – 1.80 – 2.00 – 2.20 – 2.40 – 2.70 – 3.00 – 3.90 – 4.00 mm"
+     ],
+     [
+      "Finish",
+      "Hot-dip galvanized"
+     ],
+     [
+      "Packaging",
+      "Coil"
+     ]
+    ]
+   },
+   {
+    "name": "PVC-coated wire",
+    "subtitle": "Galvanized with PVC coating",
+    "specs": [
+     [
+      "Diameter",
+      "2.60 mm"
+     ],
+     [
+      "Colors",
+      "Green, Black"
+     ]
+    ]
+   },
+   {
+    "name": "Straight galvanized wire",
+    "subtitle": "Cut into rods",
+    "specs": [
+     [
+      "Diameter",
+      "2.20 – 2.70 – 3.00 – 3.50 – 4.00 mm"
+     ],
+     [
+      "Bar length",
+      "Custom"
+     ],
+     [
+      "Finish",
+      "Hot-dip galvanized"
+     ]
+    ]
+   },
+   {
+    "name": "Black wire",
+    "subtitle": "For construction work & tying",
+    "specs": [
+     [
+      "Diameter",
+      "1.20 – 1.50 – 1.60 – 1.80 – 2.00 – 2.20 – 2.40 – 2.60 – 2.70 – 3.00 – 3.30 mm"
+     ],
+     [
+      "Packaging",
+      "Coil or 2 kg pack"
+     ]
+    ]
+   },
+   {
+    "name": "Black baling wire",
+    "subtitle": "Agricultural use",
+    "specs": [
+     [
+      "Diameter",
+      "1.80 mm"
+     ],
+     [
+      "Coil weight",
+      "40–45 kg"
+     ]
+    ]
+   },
+   {
+    "name": "Straight galvanized wire (rods)",
+    "subtitle": "Cut in bars for fencing & constructions",
+    "specs": [
+     [
+      "Thickness",
+      "4–5 mm"
+     ],
+     [
+      "Bar height",
+      "1.00 – 3.00 m"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "code": "09",
+  "groupKey": "materials",
+  "title": "Posts & Tubes",
+  "desc": "Hollow sections, galvanized tubes and angle bars for fence support.",
+  "images": [
+   "posts-tubes-1",
+   "posts-painted-2",
+   "posts-painted-3",
+   "posts-tubes-4",
+   "posts-angles-5",
+   "posts-square-new"
+  ],
+  "variants": [
+   {
+    "name": "Square Post 50x50 PVC-Coated – 2.00 mm thick",
+    "subtitle": "With base plate, PVC-coated",
+    "specs": [
+     [
+      "Dimensions",
+      "50×50 mm"
+     ],
+     [
+      "Thickness",
+      "2.00 mm"
+     ],
+     [
+      "Available heights",
+      "1.00 – 1.20 – 1.50 – 1.76 – 1.96 m"
+     ]
+    ]
+   },
+   {
+    "name": "Square Post 50x50 PVC-Coated – 1.50 mm thick",
+    "subtitle": "With base plate, PVC-coated",
+    "specs": [
+     [
+      "Dimensions",
+      "50×50 mm"
+     ],
+     [
+      "Thickness",
+      "1.50 mm"
+     ],
+     [
+      "Available heights",
+      "1.00 – 1.20 – 1.50 – 1.76 – 1.96 m"
+     ]
+    ]
+   },
+   {
+    "name": "Square Post 50x50 Galvanized – 2.00 mm thick",
+    "subtitle": "With base plate, galvanized",
+    "specs": [
+     [
+      "Dimensions",
+      "50×50 mm"
+     ],
+     [
+      "Thickness",
+      "2.00 mm"
+     ],
+     [
+      "Available heights",
+      "1.00 – 1.20 – 1.50 – 1.76 – 1.96 m"
+     ]
+    ]
+   },
+   {
+    "name": "Square Post 50x50 Galvanized – 1.50 mm thick",
+    "subtitle": "With base plate, galvanized",
+    "specs": [
+     [
+      "Dimensions",
+      "50×50 mm"
+     ],
+     [
+      "Thickness",
+      "1.50 mm"
+     ],
+     [
+      "Available heights",
+      "1.00 – 1.20 – 1.50 – 1.76 – 1.96 m"
+     ]
+    ]
+   },
+   {
+    "name": "Galvanized post pipes",
+    "subtitle": "Hot-dip galvanized, with base",
+    "specs": [
+     [
+      "Diameter",
+      "Ø42 – Ø48 – Ø60 mm"
+     ],
+     [
+      "Wall thickness",
+      "1.50 – 2.00 mm"
+     ],
+     [
+      "Height",
+      "1.50 – 2.00 – 2.50 m"
+     ],
+     [
+      "Finish",
+      "Hot-dip galvanized"
+     ]
+    ]
+   },
+   {
+    "name": "Angle iron posts",
+    "subtitle": "Corner posts, various sizes",
+    "specs": [
+     [
+      "Dimensions",
+      "30x30 – 40x40 – 50x50 mm"
+     ],
+     [
+      "Height",
+      "1.00 – 1.50 – 2.00 m"
+     ],
+     [
+      "Thickness",
+      "3.00 – 4.00 mm"
+     ]
+    ]
+   },
+   {
+    "name": "Caps, Clips & Fasteners",
+    "subtitle": "Mesh connection accessories",
+    "specs": [
+     [
+      "Caps",
+      "50x50 mm – 60x40 mm"
+     ],
+     [
+      "Connection clips",
+      "For panel mesh"
+     ],
+     [
+      "PVC clip connectors",
+      "For connecting mesh"
+     ],
+     [
+      "Plastic cap",
+      "For 50x50 mm post"
+     ],
+     [
+      "Metal screws",
+      "10x100 mm"
+     ],
+     [
+      "Anchors",
+      "M8 – M10 – M12"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "code": "10",
+  "groupKey": "materials",
+  "title": "Nails & Pins",
+  "desc": "Construction nails, steel nails, staples, forks and pins.",
+  "images": [
+   "nails-1"
+  ],
+  "variants": [
+   {
+    "name": "Construction nails",
+    "subtitle": "Full size range, 5 kg box packaging",
+    "specs": [
+     [
+      "No.4",
+      "2.50 mm × 40 mm"
+     ],
+     [
+      "No.5",
+      "2.80 mm × 50 mm"
+     ],
+     [
+      "No.6",
+      "2.80 mm × 60 mm"
+     ],
+     [
+      "No.7",
+      "3.00 mm × 70 mm"
+     ],
+     [
+      "No.8",
+      "3.50 mm × 80 mm"
+     ],
+     [
+      "No.10",
+      "4.00 mm × 100 mm"
+     ],
+     [
+      "No.11",
+      "4.00 mm × 110 mm"
+     ],
+     [
+      "No.12",
+      "4.00 mm × 120 mm"
+     ],
+     [
+      "No.15",
+      "5.00 mm × 150 mm"
+     ],
+     [
+      "No.18",
+      "6.00 mm × 180 mm"
+     ],
+     [
+      "No.20",
+      "6.00 mm × 200 mm"
+     ],
+     [
+      "Packaging",
+      "5 kg box"
+     ]
+    ]
+   },
+   {
+    "name": "Steel nails",
+    "subtitle": "Hardened, for concrete",
+    "specs": [
+     [
+      "Length",
+      "25 – 30 – 40 – 50 – 60 mm"
+     ],
+     [
+      "Material",
+      "Hardened steel"
+     ]
+    ]
+   },
+   {
+    "name": "Staples",
+    "subtitle": "Galvanized, for fence wire",
+    "specs": [
+     [
+      "Length",
+      "25 – 30 – 40 mm"
+     ],
+     [
+      "Finish",
+      "Galvanized"
+     ]
+    ]
+   },
+   {
+    "name": "Headless pins",
+    "subtitle": "For wooden constructions",
+    "specs": [
+     [
+      "Length",
+      "20 – 25 – 30 – 40 – 50 mm"
+     ],
+     [
+      "Thickness",
+      "1.00 – 1.40 mm"
+     ]
+    ]
+   },
+   {
+    "name": "Flat-head pins",
+    "subtitle": "For upholstery & cladding",
+    "specs": [
+     [
+      "Length",
+      "10 – 15 – 20 – 25 mm"
+     ],
+     [
+      "Thickness",
+      "1.00 mm"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "code": "11",
+  "groupKey": "constructions",
+  "title": "Flood Protection & Gabion",
+  "desc": "Wire cages, gabion retaining structures and flood protection.",
+  "images": [
+   "gabion-1"
+  ],
+  "variants": [
+   {
+    "name": "Heavy-galvanized flood-control wire cage",
+    "subtitle": "Flood protection / retaining",
+    "specs": [
+     [
+      "Dimensions",
+      "Made to order"
+     ],
+     [
+      "Wire thickness",
+      "4.00 – 5.00 mm"
+     ],
+     [
+      "Mesh size",
+      "50x100 mm"
+     ],
+     [
+      "Finish",
+      "Galvanized / Galfan"
+     ]
+    ]
+   },
+   {
+    "name": "Heavy-galvanized flood-control mesh roll",
+    "subtitle": "For on-site gabion construction",
+    "specs": [
+     [
+      "Wire thickness",
+      "3.00 mm"
+     ],
+     [
+      "Height",
+      "0.50 – 1.00 – 2.00 m"
+     ],
+     [
+      "Roll length",
+      "25 – 50 m"
+     ]
+    ]
+   },
+   {
+    "name": "Flood protection box",
+    "subtitle": "Ready to use, galvanized",
+    "specs": [
+     [
+      "Dimensions",
+      "2x1x1 m | 2x1x0.5 m | 3x1x1 m"
+     ],
+     [
+      "Wire thickness",
+      "3.00 – 4.00 mm"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "code": "12",
+  "groupKey": "constructions",
+  "title": "Railings & Gates - Powder Coated",
+  "desc": "Metal constructions of all types - railings, gates, shelters.",
+  "images": [
+   "gates-painted-1",
+   "gates-painted-2",
+   "gates-painted-3"
+  ],
+  "variants": [
+   {
+    "name": "Railings",
+    "subtitle": "Custom made, metal",
+    "specs": [
+     [
+      "Material",
+      "Iron or aluminum"
+     ],
+     [
+      "Manufacturing",
+      "Custom"
+     ]
+    ]
+   },
+   {
+    "name": "Metal gates",
+    "subtitle": "Single & double leaf, for fencing",
+    "specs": [
+     [
+      "Type",
+      "Single or double leaf"
+     ],
+     [
+      "Width",
+      "1.00 – 1.50 – 2.00 – 3.00 – 4.00 m"
+     ],
+     [
+      "Height",
+      "1.00 – 1.50 – 2.00 m"
+     ],
+     [
+      "Finish",
+      "Galvanized or powder coated"
+     ]
+    ]
+   },
+   {
+    "name": "Sheds",
+    "subtitle": "Metal constructions",
+    "specs": [
+     [
+      "Manufacturing",
+      "Custom"
+     ],
+     [
+      "Material",
+      "Galvanized pipes & square posts"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "code": "13",
+  "groupKey": "equipment",
+  "title": "Wheelbarrows & Tools",
+  "desc": "Powder-coated wheelbarrows, trolleys and spare parts.",
+  "images": [
+   "product-06",
+   "wheelbarrow-norma-1",
+   "wheelbarrow-norma-2",
+   "wheelbarrow-norma-3",
+   "wheelbarrow-dolly-1",
+   "wheelbarrow-dolly-2"
+  ],
+  "variants": [
+   {
+    "name": "Standard NORMA No 1 Wheelbarrow",
+    "subtitle": "Powder-coated wheelbarrow",
+    "specs": [
+     [
+      "Type",
+      "Standard"
+     ],
+     [
+      "Wheel",
+      "Pneumatic"
+     ],
+     [
+      "Finish",
+      "Powder-coated"
+     ]
+    ]
+   },
+   {
+    "name": "Heavy-duty NORMA No 3 Wheelbarrow",
+    "subtitle": "Heavy-duty, reinforced frame",
+    "specs": [
+     [
+      "Type",
+      "Heavy-duty reinforced"
+     ],
+     [
+      "Wheel",
+      "Pneumatic or solid"
+     ],
+     [
+      "Finish",
+      "Powder-coated"
+     ]
+    ]
+   },
+   {
+    "name": "Two-wheel trolley",
+    "subtitle": "Pneumatic or solid wheels",
+    "specs": [
+     [
+      "Wheels",
+      "2 - pneumatic or solid"
+     ],
+     [
+      "Use",
+      "Agricultural / construction"
+     ]
+    ]
+   },
+   {
+    "name": "Wheelbarrow spare parts",
+    "subtitle": "Wheels, tires, buckets",
+    "specs": [
+     [
+      "Wheels",
+      "Pneumatic or solid"
+     ],
+     [
+      "Buckets",
+      "Plastic or metal"
+     ],
+     [
+      "Tires",
+      "Various sizes"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "code": "14",
+  "groupKey": "constructions",
+  "title": "Fencing Construction",
+  "desc": "Complete fencing construction for plots, agricultural land, NATO-type military installations, solar parks, livestock farms. Our specialized crews undertake the full construction and installation of every fence, customized to client specifications.",
+  "images": [
+   "product-05",
+   "norma-panel-2",
+   "fencing-enhanced-1",
+   "fencing-enhanced-2",
+   "fencing-real-1",
+   "fencing-real-2",
+   "fencing-real-3",
+   "fencing-real-4",
+   "fencing-real-5",
+   "fencing-real-6",
+   "fencing-real-7"
+  ],
+  "variants": [
+   {
+    "name": "Plot fencing",
+    "subtitle": "Full construction with panel or mesh",
+    "specs": [
+     [
+      "Types",
+      "Powder-coated panel, welded, chain-link"
+     ],
+     [
+      "Posts",
+      "\t50×50 hollow sections, tubes, angle bars"
+     ],
+     [
+      "Accessories",
+      "Clips, caps, screws, tensioners"
+     ]
+    ]
+   },
+   {
+    "name": "Agricultural land fencing",
+    "subtitle": "Durable construction for agricultural use",
+    "specs": [
+     [
+      "Materials",
+      "Welded or chain-link mesh"
+     ],
+     [
+      "Support",
+      "Angle bars or galvanized tubes"
+     ]
+    ]
+   },
+   {
+    "name": "NATO-type military installation fencing",
+    "subtitle": "High security with concertina wire",
+    "specs": [
+     [
+      "Type",
+      "Mesh + barbed wire + concertina"
+     ],
+     [
+      "Security",
+      "NATO type"
+     ]
+    ]
+   },
+   {
+    "name": "Solar park fencing",
+    "subtitle": "Construction according to specifications",
+    "specs": [
+     [
+      "Type",
+      "Panel or galvanized mesh"
+     ],
+     [
+      "Height",
+      "Custom"
+     ]
+    ]
+   },
+   {
+    "name": "Livestock farm fencing",
+    "subtitle": "Special constructions for livestock",
+    "specs": [
+     [
+      "Materials",
+      "Welded mesh, angle irons"
+     ],
+     [
+      "Type",
+      "Durable construction"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "code": "15",
+  "groupKey": "constructions",
+  "title": "Agricultural Installations",
+  "desc": "Posts and equipment for kiwi, asparagus, vineyards and greenhouses.",
+  "images": [
+   "fencing-real-2",
+   "fencing-real-3",
+   "fencing-real-4"
+  ],
+  "variants": [
+   {
+    "name": "Farmland post support",
+    "subtitle": "For kiwi, asparagus, vineyards",
+    "specs": [
+     [
+      "Material",
+      "Galvanized tubes & hollow sections"
+     ],
+     [
+      "Height",
+      "1.50 – 2.00 – 2.50 – 3.00 m"
+     ],
+     [
+      "Manufacturing",
+      "Custom"
+     ]
+    ]
+   },
+   {
+    "name": "Greenhouses",
+    "subtitle": "Metal frame, galvanized",
+    "specs": [
+     [
+      "Frame",
+      "Galvanized tubes"
+     ],
+     [
+      "Type",
+      "Tunnel or polycarbonate"
+     ],
+     [
+      "Manufacturing",
+      "Custom"
+     ]
+    ]
+   },
+   {
+    "name": "Vineyard equipment",
+    "subtitle": "Posts, wires, tensioners",
+    "specs": [
+     [
+      "Posts",
+      "Angle bars or tubes"
+     ],
+     [
+      "Tension wire",
+      "Galvanized 2.20 – 2.70 mm"
+     ],
+     [
+      "Tensioners",
+      "Metal"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "code": "16",
+  "groupKey": "constructions",
+  "title": "Decorative Constructions",
+  "desc": "Decorative wire baskets and architectural solutions with gabion.",
+  "images": [
+   "decorative-1"
+  ],
+  "variants": [
+   {
+    "name": "Decorative gabion «KORINA»",
+    "subtitle": "For gardens, landscaping & outdoor spaces",
+    "specs": [
+     [
+      "Type",
+      "Box or column"
+     ],
+     [
+      "Dimensions",
+      "Custom"
+     ],
+     [
+      "Wire thickness",
+      "3.00 – 4.00 mm"
+     ],
+     [
+      "Filling",
+      "Natural stone, pebbles"
+     ]
+    ]
+   },
+   {
+    "name": "Retaining walls",
+    "subtitle": "With natural stone, gabion system",
+    "specs": [
+     [
+      "Height",
+      "0.50 – 1.00 – 2.00+ m"
+     ],
+     [
+      "Width",
+      "0.30 – 0.50 – 1.00 m"
+     ],
+     [
+      "Length",
+      "Custom"
+     ]
+    ]
+   }
+  ]
+ }
+]
