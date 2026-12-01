@@ -26,7 +26,7 @@ main{display:block}
 .ps-logo:hover .ps-logo__img,.ps-logo:focus-visible .ps-logo__img{transform:rotateY(360deg)}
 .ps-logo__text{font:700 18px/1.15 var(--font-display);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media (max-width:1180px){.ps-logo__text{display:none}}
-@media (max-width:1439px){html[lang=el] .ps-logo__text{display:none}}
+@media (max-width:1699px){html[lang=el] .ps-logo__text{display:none}}
 .ps-nav a{padding-inline:12px}
 .ps-header__cta{white-space:nowrap}
 .ps-nav{margin-left:auto}
