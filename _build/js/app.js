@@ -166,23 +166,56 @@
     var cur = 0;
     btns.forEach(function (b, i) {
       b.addEventListener("click", function () {
-        cur = i; main.src = b.getAttribute("data-mid"); main.alt = $("img", b).alt;
+        cur = i; main.src = b.getAttribute("data-full"); main.alt = $("img", b).alt;
         btns.forEach(function (x) { x.removeAttribute("aria-current"); }); b.setAttribute("aria-current", "true");
       });
     });
     var mb = $(".ps-cat__main-btn", cat);
     if (mb) mb.addEventListener("click", function () { if (window.PSLightbox) window.PSLightbox(list, cur); });
   });
+  var cats = $$(".ps-cat"), navLinks = $$(".ps-catnav a");
+  var selectCat = function (id, push) {
+    var found = false;
+    cats.forEach(function (c) { var on = c.id === id; c.hidden = !on; if (on) found = true; });
+    if (!found) return false;
+    navLinks.forEach(function (a) { if (a.getAttribute("data-target") === id) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); });
+    if (push && history.replaceState) history.replaceState(null, "", "#" + id);
+    return true;
+  };
+  navLinks.forEach(function (a) {
+    a.addEventListener("click", function (e) {
+      e.preventDefault(); selectCat(a.getAttribute("data-target"), true);
+      if (window.matchMedia("(max-width:900px)").matches) { var t = document.getElementById(a.getAttribute("data-target")); if (t) t.scrollIntoView({ behavior: "smooth", block: "start" }); }
+    });
+  });
+  $$(".ps-copylink").forEach(function (btn) {
+    var label = $("span", btn), tm = null;
+    btn.addEventListener("click", function () {
+      var id = btn.closest(".ps-cat").id, url = location.origin + location.pathname + "#" + id;
+      var done = function () { label.textContent = btn.getAttribute("data-copied"); btn.classList.add("is-done"); clearTimeout(tm); tm = setTimeout(function () { label.textContent = btn.getAttribute("data-label"); btn.classList.remove("is-done"); }, 2200); };
+      var fallback = function () { var ta = document.createElement("textarea"); ta.value = url; ta.setAttribute("readonly", ""); ta.style.cssText = "position:fixed;top:0;left:0;opacity:0"; document.body.appendChild(ta); ta.select(); try { document.execCommand("copy"); } catch (e) {} document.body.removeChild(ta); done(); };
+      if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback); else fallback();
+    });
+    btn.setAttribute("aria-live", "polite");
+  });
+  $$(".ps-variants details").forEach(function (d) {
+    d.addEventListener("toggle", function () { if (d.open) $$("details", d.parentNode).forEach(function (o) { if (o !== d) o.open = false; }); });
+  });
   var chips = $$(".ps-chip[data-group]");
   chips.forEach(function (c) {
     c.addEventListener("click", function () {
-      var g = c.getAttribute("data-group"), n = 0;
+      var g = c.getAttribute("data-group"), n = 0, first = null, curVisible = false;
       chips.forEach(function (x) { x.setAttribute("aria-pressed", String(x === c)); });
-      $$(".ps-cat").forEach(function (cat) { var show = g === "all" || cat.getAttribute("data-group") === g; cat.hidden = !show; if (show) n++; });
+      $$(".ps-catnav li").forEach(function (li) {
+        var show = g === "all" || li.getAttribute("data-group") === g; li.hidden = !show;
+        if (show) { n++; var a = $("a", li); if (!first) first = a.getAttribute("data-target"); if (a.getAttribute("aria-current") === "true") curVisible = true; }
+      });
+      if (!curVisible && first) selectCat(first, true);
       var cnt = $(".ps-count"); if (cnt) cnt.textContent = n + " " + T.categories;
     });
   });
-  if (location.hash) { var tgt = document.getElementById(location.hash.slice(1)); if (tgt && tgt.hidden) tgt.hidden = false; }
+  if (cats.length) { if (!(location.hash && selectCat(decodeURIComponent(location.hash.slice(1)), false))) selectCat(cats[0].id, false); }
+  window.addEventListener("hashchange", function () { if (cats.length && location.hash) selectCat(decodeURIComponent(location.hash.slice(1)), false); });
 
   /* ---------- Cookies + χάρτης ---------- */
   var cbox = $(".ps-cookies");

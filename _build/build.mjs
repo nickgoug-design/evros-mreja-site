@@ -332,14 +332,18 @@ function productsPage(lang) {
   const u = ui[lang], t = tr(lang), cats = cfg.productsData[lang], name = cfg.meta.products[lang].h1;
   const groups = ["all", "mesh", "security", "materials", "constructions", "equipment"].filter((g) => g === "all" || cats.some((c) => c.groupKey === g));
   const chips = groups.map((g) => `<button type="button" class="ps-chip" data-group="${g}" aria-pressed="${g === "all"}">${esc(u.groups[g])}</button>`).join("");
+  const navItems = [];
   const items = cats.map((c) => {
     const imgs = c.images, [w, h] = dim(imgs[0], 600), id = cfg.anchors[c.code];
     const thumbs = imgs.length > 1 ? `<div class="ps-cat__thumbs">${imgs.map((s, i) => `<button type="button" data-full="${img(s, 1600)}" data-mid="${img(s, 600)}" ${i === 0 ? 'aria-current="true"' : ""} aria-label="${esc(u.photoOf)} ${i + 1}"><img src="${img(s, 160)}" width="${dim(s, 160)[0]}" height="${dim(s, 160)[1]}" alt="${esc(c.title)} — ${esc(u.photoOf)} ${i + 1}" loading="lazy"></button>`).join("")}</div>`
       : `<div class="ps-cat__thumbs" hidden><button type="button" data-full="${img(imgs[0], 1600)}" data-mid="${img(imgs[0], 600)}"><img src="${img(imgs[0], 160)}" alt="${esc(c.title)}"></button></div>`;
     const variants = c.variants.map((v) => `<details><summary><span>${esc(v.name.replace(/\s+/g, " "))}<small>${esc(v.subtitle)}</small></span></summary><dl>${v.specs.map(([k, val]) => `<dt>${esc(k)}</dt><dd>${esc(String(val).trim())}</dd>`).join("")}</dl></details>`).join("");
+    const nav = `<li data-group="${c.groupKey}"><a href="#${id}" data-target="${id}"><span class="ps-catnav__code">${esc(c.code)}</span><span class="ps-catnav__title">${esc(c.title)}</span></a></li>`;
+    navItems.push(nav);
     return `<article class="ps-card ps-cat" id="${id}" data-group="${c.groupKey}">
-  <div><button type="button" class="ps-cat__main-btn" aria-label="${esc(u.galleryOpen)}"><img class="ps-cat__main" src="${img(imgs[0], 600)}" width="${w}" height="${h}" alt="${esc(c.title)} — ${esc(u.photoOf)} 1" loading="lazy"></button>${thumbs}</div>
-  <div><p class="ps-cat__code">${esc(c.code)} · ${esc(u.groups[c.groupKey] || "")}</p><h2>${esc(c.title)}</h2><p class="ps-cat__tag">${esc(c.tagline || c.desc)}</p>
+  <div class="ps-cat__photo"><button type="button" class="ps-cat__main-btn" aria-label="${esc(u.galleryOpen)}"><img class="ps-cat__main" src="${img(imgs[0], 1600)}" width="${w}" height="${h}" alt="${esc(c.title)} — ${esc(u.photoOf)} 1" loading="lazy"></button><button type="button" class="ps-copylink" data-copied="${esc(u.linkCopied)}" data-label="${esc(u.copyLink)}"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg><span>${esc(u.copyLink)}</span></button></div>
+  ${thumbs}
+  <div class="ps-cat__body"><p class="ps-cat__code">${esc(c.code)} · ${esc(u.groups[c.groupKey] || "")}</p><h2>${esc(c.title)}</h2><p class="ps-cat__tag">${esc(c.tagline || c.desc)}</p>
     ${c.tagline && c.desc ? `<p class="ps-text">${esc(c.desc)}</p>` : ""}
     <p class="ps-contact__label" style="margin:var(--space-4) 0 var(--space-2)">${esc(u.variantsLabel)}</p><div class="ps-variants">${variants}</div>
     <div class="ps-actions"><a class="ps-btn ps-btn--primary" href="${route("home", lang)}#contact">${esc(u.askQuote)}</a></div></div>
@@ -347,7 +351,7 @@ function productsPage(lang) {
   }).join("");
   const body = `<section class="ps-pagehead"><div class="ps-container"><nav class="ps-crumbs" aria-label="breadcrumb"><ol><li><a href="${route("home", lang)}">${esc(u.breadcrumbHome)}</a></li><li aria-current="page">${esc(u.nav.products)}</li></ol></nav>
   <p class="ps-eyebrow">${esc(u.productsEyebrow)}</p><h1 class="ps-h1">${esc(name)}</h1><p class="ps-lead">${esc(cfg.meta.products[lang].lead)}</p></div></section>
-<section class="ps-section" style="padding-top:var(--space-8)"><div class="ps-container"><div class="ps-filters" role="group" aria-label="${esc(u.productsEyebrow)}">${chips}<span class="ps-count" style="margin-left:var(--space-2);color:var(--ink-muted);font-size:14px">${cats.length} ${esc(u.categories)}</span></div><div class="ps-cats">${items}</div></div></section>`;
+<section class="ps-section" style="padding-top:var(--space-8)"><div class="ps-container"><div class="ps-filters" role="group" aria-label="${esc(u.productsEyebrow)}">${chips}<span class="ps-count" style="margin-left:var(--space-2);color:var(--ink-muted);font-size:14px">${cats.length} ${esc(u.categories)}</span></div><div class="ps-catalog"><nav class="ps-catnav" aria-label="${esc(u.nav.products)}"><ul>${navItems.join("")}</ul></nav><div class="ps-cats">${items}</div></div></div></section>`;
   return page(lang, "products", { title: cfg.meta.products[lang].title, desc: cfg.meta.products[lang].desc, jsonld: [breadcrumbLd(lang, "products", u.nav.products)], body });
 }
 
