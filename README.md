@@ -16,7 +16,7 @@ npm run dev            # τοπικός server στο :8787
 
 ## Deploy
 `npx wrangler deploy` (ή σύνδεση του repo στο Cloudflare Workers Builds).
-Φόρμα επικοινωνίας: Cloudflare `send_email` binding — επαλήθευσε το `MAIL_TO` στο Email Routing και όρισε `MAIL_FROM` σε domain του λογαριασμού. Χωρίς ρύθμιση το API επιστρέφει 503 και η φόρμα δείχνει τα εναλλακτικά κουμπιά.
+Επικοινωνία: κουμπιά email/τηλεφώνου (και Viber/WhatsApp όπου υπάρχει κινητό). Δεν υπάρχει φόρμα.
 
 ## Πριν την παραγωγή
 - Έλεγχος επωνυμίας, κειμένου πολιτικής απορρήτου και χάρτη (Business Profile).

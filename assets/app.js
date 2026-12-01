@@ -35,8 +35,14 @@
       idx = (n + slides.length) % slides.length;
       slides[idx].classList.add("is-active"); dots[idx] && dots[idx].setAttribute("aria-current", "true");
     };
-    var stop = function () { if (timer) { clearInterval(timer); timer = null; } };
-    var start = function () { stop(); if (!userPaused && !noMotion()) timer = setInterval(function () { show(idx + 1); }, 6000); };
+    var stop = function () { if (timer) { clearTimeout(timer); timer = null; } };
+    var delayFor = function () {
+      var s = slides[idx];
+      if (vid && s && s.contains(vid) && isFinite(vid.duration) && vid.duration > 0) return Math.max(6000, Math.round((vid.duration - vid.currentTime) * 1000) + 300);
+      return 6000;
+    };
+    var tick = function () { show(idx + 1); if (vid && slides[idx].contains(vid)) { try { vid.currentTime = 0; } catch (e) {} } timer = setTimeout(tick, delayFor()); };
+    var start = function () { stop(); if (!userPaused && !noMotion()) timer = setTimeout(tick, delayFor()); };
     var setPaused = function (p) {
       userPaused = p;
       if (pauseBtn) { pauseBtn.textContent = p ? "▶" : "❚❚"; pauseBtn.setAttribute("aria-label", p ? T.play : T.pause); pauseBtn.setAttribute("aria-pressed", String(p)); }
@@ -53,6 +59,7 @@
         hero.style.setProperty("--px", (-x * 22).toFixed(1) + "px"); hero.style.setProperty("--py", (-y * 14).toFixed(1) + "px");
       });
     }
+    if (vid && !isFinite(vid.duration)) vid.addEventListener("loadedmetadata", start, { once: true });
     start();
     if (noMotion() && vid) vid.pause();
   }
@@ -215,6 +222,7 @@
     c.toggle("a11y-gray", !!st.gray); c.toggle("a11y-links", !!st.links); c.toggle("a11y-readable", !!st.readable);
     c.toggle("a11y-spacing", !!st.spacing); c.toggle("a11y-cursor", !!st.cursor); c.toggle("no-motion", !!st.motion);
     if (st.contrast) root.setAttribute("data-theme", "contrast"); else if (st.dark) root.setAttribute("data-theme", "dark"); else root.removeAttribute("data-theme");
+    $$(".ps-theme-btn").forEach(function (b) { b.setAttribute("aria-pressed", String(!!st.dark)); });
     if (panel) {
       $$("[data-a11y]", panel).forEach(function (b) { var k = b.getAttribute("data-a11y"); if (k !== "reset") b.setAttribute("aria-pressed", String(!!st[k])); });
       $$("[data-font]", panel).forEach(function (b) { b.setAttribute("aria-pressed", String(+b.getAttribute("data-font") === (st.font || 0))); });
@@ -235,5 +243,8 @@
     });
     $$("[data-font]", panel).forEach(function (b) { b.addEventListener("click", function () { st.font = +b.getAttribute("data-font") || 0; store.set(KEY, st); apply(); }); });
   }
+  $$(".ps-theme-btn").forEach(function (b) {
+    b.addEventListener("click", function () { st.dark = !st.dark; if (st.dark) st.contrast = false; store.set(KEY, st); apply(); });
+  });
   apply();
 })();

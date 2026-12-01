@@ -127,7 +127,7 @@ function topbar(lang) {
     <span class="ps-topbar__item">${icons.phone}<span>${esc(u.phone)}&nbsp; <a href="tel:${c.phoneTel}">${esc(c.phone)}</a></span></span>
     <span class="ps-topbar__item ps-topbar__item--mail">${icons.mail}<span><a href="mailto:${c.email}">${esc(c.email)}</a></span></span>
   </div>
-  <div class="ps-topbar__social" role="group" aria-label="${esc(u.social)}">${socialLinks()}</div>
+  <div class="ps-topbar__social" role="group" aria-label="${esc(u.social)}"><button type="button" class="ps-theme-btn" data-a11y="dark" aria-pressed="false" aria-label="${esc(u.themeDark)}" title="${esc(u.themeDark)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg></button>${socialLinks()}</div>
 </div></div>`;
 }
 
@@ -298,16 +298,11 @@ function homePage(lang) {
       <li class="ps-contact__item"><span class="ps-contact__label">${esc(u.email)}</span><a href="mailto:${c.email}">${esc(c.email)}</a></li>
     </ul>
     <p>${esc(t.contact.ctaText)}</p>
-    <form class="ps-form" novalidate aria-label="${esc(u.contactTitle)}">
-      <div class="ps-field"><label for="f-name">${esc(u.formName)}</label><input id="f-name" name="name" autocomplete="name" required maxlength="120"></div>
-      <div class="ps-field"><label for="f-contact">${esc(u.formContact)}</label><input id="f-contact" name="contact" autocomplete="email" required maxlength="160"></div>
-      <div class="ps-field"><label for="f-msg">${esc(u.formMessage)}</label><textarea id="f-msg" name="message" required maxlength="3000"></textarea></div>
-      <div class="ps-hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
-      <label class="ps-check"><input type="checkbox" name="consent" required><span>${esc(u.formConsent)} <a href="${route("privacy", lang)}">${esc(u.formConsentLink)}</a>.</span></label>
-      <button class="ps-btn ps-btn--primary" type="submit">${esc(u.formSend)}</button>
-      <p class="ps-form__msg" role="status" aria-live="polite"></p>
-      <div class="ps-fallback"></div>
-    </form>
+    <div class="ps-contact__actions">
+      <a class="ps-btn ps-btn--primary" href="mailto:${c.email}?subject=${encodeURIComponent(cfg.fallbackSubject[lang])}">${esc(u.viaEmail)}</a>
+      <a class="ps-btn ps-btn--secondary" href="tel:${c.phoneTel}">${esc(u.callUs)}</a>
+      ${c.phoneDigits ? `<a class="ps-btn ps-btn--secondary" href="viber://chat?number=${encodeURIComponent(c.phoneIntl)}">${esc(u.viaViber)}</a><a class="ps-btn ps-btn--secondary" href="https://wa.me/${c.phoneDigits}" rel="noopener">${esc(u.viaWhatsapp)}</a>` : ""}
+    </div>
     <div class="ps-socials">${socialLinks()}</div>
   </div>
   <div>

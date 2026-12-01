@@ -275,3 +275,8 @@ html[data-theme="dark"] .ps-coin__front{background:#fff}
 .ps-vision>*,.ps-about>*,.ps-contact>*,.ps-cat>*,.ps-footer__grid>*{min-width:0}
 .ps-values strong,.ps-values span,.ps-timeline h3,.ps-timeline p,.ps-service h3{overflow-wrap:anywhere}
 main{overflow-x:clip}
+
+.ps-theme-btn{display:inline-flex;width:30px;height:30px;align-items:center;justify-content:center;border-radius:var(--radius-pill);border:1px solid rgba(215,237,248,.45);background:transparent;color:inherit;cursor:pointer;padding:0}
+.ps-theme-btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
+.ps-theme-btn:hover,.ps-theme-btn[aria-pressed=true]{background:var(--sky);color:var(--navy)}
+.ps-contact__actions{display:flex;flex-wrap:wrap;gap:var(--space-3);margin:var(--space-4) 0}
