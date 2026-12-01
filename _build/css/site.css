@@ -280,3 +280,11 @@ main{overflow-x:clip}
 .ps-theme-btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
 .ps-theme-btn:hover,.ps-theme-btn[aria-pressed=true]{background:var(--sky);color:var(--navy)}
 .ps-contact__actions{display:flex;flex-wrap:wrap;gap:var(--space-3);margin:var(--space-4) 0}
+
+/* Βίντεο φόντου σε όλη τη σελίδα: σταθερό πίσω από τις ενότητες, ξεθωριασμένο με veil */
+.ps-pagebg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:var(--surface-000)}
+.ps-pagebg video{width:100%;height:100%;object-fit:cover}
+.ps-pagebg::after{content:"";position:absolute;inset:0;background:color-mix(in srgb,var(--surface-000) 86%,transparent)}
+html[data-theme="dark"] .ps-pagebg::after{background:color-mix(in srgb,var(--surface-000) 90%,transparent)}
+.ps-section--alt{background:color-mix(in srgb,var(--surface-200) 60%,transparent)}
+.ps-header{background:var(--surface-000)}

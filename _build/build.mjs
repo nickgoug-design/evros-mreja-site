@@ -193,10 +193,16 @@ function widgets(lang, extra = "") {
   return `${lightbox}${panel}${cookies}<script>window.PS=${JSON.stringify(PS)}</script><script src="/assets/app.js?v=${V}" defer></script>`;
 }
 
+function pageBg() {
+  return `<div class="ps-pagebg" aria-hidden="true"><video muted loop playsinline autoplay preload="metadata" poster="/media/hero-poster.webp?v=${V}" tabindex="-1">
+<source src="/media/hero-mobile.mp4?v=${V}" type="video/mp4" media="(max-width:700px)"><source src="/media/hero.webm?v=${V}" type="video/webm"><source src="/media/hero.mp4?v=${V}" type="video/mp4"></video></div>`;
+}
+
 function page(lang, pg, { title, desc, jsonld, body, preload, noindex }) {
   pageOfFooter = pg === "404" ? "home" : pg;
   return `${head({ lang, page: pg, title, desc, jsonld, preload, noindex })}
 <body>
+${pageBg()}
 ${topbar(lang)}
 ${header(lang, pg)}
 <main id="main" tabindex="-1">

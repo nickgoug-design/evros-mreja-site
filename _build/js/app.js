@@ -46,6 +46,7 @@
     var setPaused = function (p) {
       userPaused = p;
       if (pauseBtn) { pauseBtn.textContent = p ? "▶" : "❚❚"; pauseBtn.setAttribute("aria-label", p ? T.play : T.pause); pauseBtn.setAttribute("aria-pressed", String(p)); }
+      var bgp = $(".ps-pagebg video"); if (bgp) { if (p) bgp.pause(); else if (!noMotion()) { var pb = bgp.play(); if (pb && pb.catch) pb.catch(function () {}); } }
       if (vid) { if (p) vid.pause(); else if (!noMotion()) { var pr = vid.play(); if (pr && pr.catch) pr.catch(function () {}); } }
       start();
     };
@@ -228,6 +229,7 @@
       $$("[data-font]", panel).forEach(function (b) { b.setAttribute("aria-pressed", String(+b.getAttribute("data-font") === (st.font || 0))); });
     }
     var v = $(".ps-hero video"); if (v) { if (st.motion) v.pause(); }
+    var bv = $(".ps-pagebg video"); if (bv) { if (st.motion) bv.pause(); else if (bv.paused) { var pq = bv.play(); if (pq && pq.catch) pq.catch(function () {}); } }
   };
   if (fab && panel) {
     fab.addEventListener("click", function () { var o = panel.classList.toggle("is-open"); fab.setAttribute("aria-expanded", String(o)); });
