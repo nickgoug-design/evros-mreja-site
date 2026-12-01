@@ -3,8 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node _build/build.mjs",
-    "build:final": "SITE_URL=https://www.evros-mreja.com DEMO=0 node _build/build.mjs",
+    "build": "SITE_URL=https://www.evros-mreja.com DEMO=0 node _build/build.mjs",
+    "build:final": "npm run build",
     "dev": "node _build/dev-server.mjs"
   }
 }
