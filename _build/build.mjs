@@ -253,6 +253,7 @@ function homePage(lang) {
   const hero = `<section class="ps-hero" aria-roledescription="carousel" aria-label="${esc(u.heroLabel)}">
   ${slides}
   <div class="ps-hero__content"><div class="ps-container">
+    <div class="ps-hero__coin"><div class="ps-coin-wrap"><div class="ps-coin" role="img" aria-label="${esc(cfg.brand)} — ${esc(u.coinBack)} ${cfg.founded}"><div class="ps-coin__face ps-coin__front"><img src="/assets/logo-200.webp?v=${V}" alt="" width="100" height="100"></div><div class="ps-coin__face ps-coin__back"><div>${esc(u.coinBack)}<b>${cfg.founded}</b></div></div></div><p class="ps-coin-hint">${esc(u.coinHint)}</p></div></div>
     <h1><span>${esc(t.hero.title1)}</span><span>${esc(t.hero.title2)}</span></h1>
     <p>${esc(t.hero.subtitle)}</p>
     <div class="ps-hero__actions"><a class="ps-btn ps-btn--primary" href="#about">${esc(t.hero.cta)}</a><a class="ps-btn ps-btn--on-media" href="${route("products", lang)}">${esc(u.heroCta2)}</a></div>
@@ -273,7 +274,6 @@ function homePage(lang) {
       <div class="ps-actions"><a class="ps-btn ps-btn--primary" href="${route("products", lang)}">${esc(u.allProducts)}</a></div></div>
     <div class="ps-about__media ps-reveal" style="--d:.12s">
       <div class="ps-about__photo ps-tilt"><img src="${img("aboutPic", 600)}" width="${dim("aboutPic", 600)[0]}" height="${dim("aboutPic", 600)[1]}" alt="${esc(alt("aboutPic", lang))}" loading="lazy"></div>
-      <div class="ps-coin-wrap"><div class="ps-coin" role="img" aria-label="${esc(cfg.brand)} — ${esc(u.coinBack)} ${cfg.founded}"><div class="ps-coin__face ps-coin__front"><img src="/assets/logo-200.webp?v=${V}" alt="" width="100" height="100"></div><div class="ps-coin__face ps-coin__back"><div>${esc(u.coinBack)}<b>${cfg.founded}</b></div></div></div><p class="ps-coin-hint">${esc(u.coinHint)}</p></div>
     </div>
   </div>
   <div class="ps-counters">${counters}</div>

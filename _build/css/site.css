@@ -59,6 +59,11 @@ main{display:block}
 .ps-hero::after{z-index:1}
 .ps-hero__content{z-index:2;position:relative;bottom:auto;display:flex;align-items:flex-end;min-height:max(560px,88vh);padding:var(--space-24) 0 var(--space-24)}
 .ps-hero__content .ps-container{width:100%}
+.ps-hero__content .ps-container{position:relative}
+.ps-hero__coin{position:absolute;top:calc(-1 * min(120px,10vh));right:var(--space-6);z-index:2}
+.ps-hero__coin .ps-coin{width:190px;height:190px}
+.ps-hero__coin .ps-coin-hint{color:var(--on-media);opacity:.85;text-shadow:0 1px 3px rgba(0,0,0,.5)}
+@media (max-width:900px){.ps-hero__coin{position:relative;top:auto;right:auto;margin-bottom:var(--space-6);text-align:left}.ps-hero__coin .ps-coin{width:120px;height:120px;margin:0}.ps-hero__coin .ps-coin-hint{display:none}}
 .ps-hero h1{max-width:18ch;perspective:800px}
 .ps-hero h1 span{display:block;transform-origin:50% 100%;animation:ps-in3d .9s cubic-bezier(.2,.7,.2,1) both}
 .ps-hero h1 span:nth-child(2){animation-delay:.12s}
