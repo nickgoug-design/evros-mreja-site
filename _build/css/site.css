@@ -206,7 +206,7 @@ html:not(.js) .ps-reveal{opacity:1;transform:none}
 .ps-catnav__code,.ps-catnav__title{padding:0 var(--space-3)}
 .ps-catnav__code{display:block;font:600 11px/14px var(--font-sans);letter-spacing:.12em;opacity:.7}
 .ps-catnav__title{display:block;font:600 15px/20px var(--font-sans)}
-@media (max-width:900px){.ps-catalog{grid-template-columns:1fr}.ps-catnav{position:static;max-height:none;overflow:visible}.ps-catnav ul{display:flex;overflow-x:auto;gap:var(--space-2);padding-bottom:var(--space-2)}.ps-catnav li{flex:none;width:140px}.ps-catnav a{height:100%}}
+@media (max-width:900px){.ps-catalog{grid-template-columns:minmax(0,1fr)}.ps-catnav{position:static;max-height:none;overflow:visible}.ps-catnav ul{display:flex;overflow-x:auto;gap:var(--space-2);padding-bottom:var(--space-2)}.ps-catnav li{flex:none;width:140px}.ps-catnav a{height:100%}}
 .ps-cats{display:block}
 .ps-cat{display:block;padding:var(--space-6);scroll-margin-top:calc(var(--header-height) + 16px)}
 .ps-cat__photo{position:relative}
@@ -314,3 +314,12 @@ html[data-theme="dark"] .ps-pagebg::after{opacity:.9}
 .ps-section--alt{background:var(--surface-200)}
 @supports (background:color-mix(in srgb,red,blue)){.ps-section--alt{background:color-mix(in srgb,var(--surface-200) 60%,transparent)}}
 .ps-header{background:var(--surface-000)}
+
+/* Κινητό: τίποτα δεν βγαίνει εκτός οθόνης στα προϊόντα */
+.ps-catalog>*,.ps-cats,.ps-cat,.ps-cat__photo,.ps-cat__body,.ps-variants,.ps-variants details{min-width:0;max-width:100%}
+.ps-cat__main-btn,.ps-cat__main{max-width:100%}
+.ps-variants summary,.ps-variants summary span,.ps-variants dl,.ps-variants dt,.ps-variants dd{overflow-wrap:anywhere;word-break:normal}
+.ps-cat h2{overflow-wrap:anywhere}
+@media (max-width:600px){.ps-cat{padding:var(--space-3)}.ps-cat h2{font-size:22px;line-height:28px}}
+.ps-catnav__title{white-space:normal;overflow-wrap:anywhere;hyphens:auto}
+@media (max-width:900px){.ps-catnav li{width:128px}.ps-catnav__title{font-size:13px;line-height:17px}}
