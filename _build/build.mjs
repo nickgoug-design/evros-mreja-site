@@ -194,8 +194,12 @@ function widgets(lang, extra = "") {
 }
 
 function pageBg() {
-  return `<div class="ps-pagebg" aria-hidden="true"><video muted loop playsinline autoplay preload="metadata" poster="/media/hero-poster.webp?v=${V}" tabindex="-1">
+  const layers = cfg.slides.map((s, i) => {
+    if (s.video) return `<div class="ps-pagebg__slide${i === 0 ? " is-active" : ""}"><video muted loop playsinline autoplay preload="metadata" poster="/media/hero-poster.webp?v=${V}" tabindex="-1">
 <source src="/media/hero-mobile.mp4?v=${V}" type="video/mp4" media="(max-width:700px)"><source src="/media/hero.webm?v=${V}" type="video/webm"><source src="/media/hero.mp4?v=${V}" type="video/mp4"></video></div>`;
+    return `<div class="ps-pagebg__slide${i === 0 ? " is-active" : ""}"><img src="${img(s.img, 600)}" srcset="${img(s.img, 600)} 600w, ${img(s.img, 1600)} 1600w" sizes="100vw" alt="" loading="lazy" decoding="async"></div>`;
+  }).join("");
+  return `<div class="ps-pagebg" aria-hidden="true">${layers}</div>`;
 }
 
 function page(lang, pg, { title, desc, jsonld, body, preload, noindex }) {

@@ -25,6 +25,27 @@
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") { header.classList.remove("is-open"); burger.setAttribute("aria-expanded", "false"); } });
   }
 
+  /* ---------- Φόντο σελίδας: slideshow (βίντεο + φωτογραφίες) πίσω από όλες τις ενότητες ---------- */
+  var bgCtl = (function () {
+    var wrap = $(".ps-pagebg"); if (!wrap) return null;
+    var sl = $$(".ps-pagebg__slide", wrap), v = $("video", wrap), i = 0, t = null, paused = false;
+    var isVid = function () { return v && sl[i] && sl[i].contains(v); };
+    var playing = function () { return !paused && !noMotion() && !document.hidden; };
+    var playVid = function () { if (!v) return; var p = v.play(); if (p && p.catch) p.catch(function () {}); };
+    var delay = function () { return isVid() && isFinite(v.duration) && v.duration > 0 ? Math.max(6000, Math.round((v.duration - v.currentTime) * 1000) + 300) : 7000; };
+    var schedule = function () { if (t) { clearTimeout(t); t = null; } if (playing() && sl.length > 1) t = setTimeout(function () { show(i + 1); schedule(); }, delay()); };
+    var show = function (n) {
+      sl[i].classList.remove("is-active"); i = (n + sl.length) % sl.length; sl[i].classList.add("is-active");
+      if (isVid()) { try { v.currentTime = 0; } catch (e) {} if (playing()) playVid(); }
+      else if (v) setTimeout(function () { if (!isVid()) v.pause(); }, 2000);
+    };
+    var sync = function () { if (v) { if (playing() && isVid()) playVid(); else v.pause(); } schedule(); };
+    if (v && !isFinite(v.duration)) v.addEventListener("loadedmetadata", schedule, { once: true });
+    document.addEventListener("visibilitychange", sync);
+    sync();
+    return { setUser: function (p) { paused = p; sync(); }, sync: sync };
+  })();
+
   /* ---------- Hero slideshow ---------- */
   var hero = $(".ps-hero");
   if (hero) {
@@ -46,7 +67,7 @@
     var setPaused = function (p) {
       userPaused = p;
       if (pauseBtn) { pauseBtn.textContent = p ? "▶" : "❚❚"; pauseBtn.setAttribute("aria-label", p ? T.play : T.pause); pauseBtn.setAttribute("aria-pressed", String(p)); }
-      var bgp = $(".ps-pagebg video"); if (bgp) { if (p) bgp.pause(); else if (!noMotion()) { var pb = bgp.play(); if (pb && pb.catch) pb.catch(function () {}); } }
+      if (bgCtl) bgCtl.setUser(p);
       if (vid) { if (p) vid.pause(); else if (!noMotion()) { var pr = vid.play(); if (pr && pr.catch) pr.catch(function () {}); } }
       start();
     };
@@ -229,7 +250,7 @@
       $$("[data-font]", panel).forEach(function (b) { b.setAttribute("aria-pressed", String(+b.getAttribute("data-font") === (st.font || 0))); });
     }
     var v = $(".ps-hero video"); if (v) { if (st.motion) v.pause(); }
-    var bv = $(".ps-pagebg video"); if (bv) { if (st.motion) bv.pause(); else if (bv.paused) { var pq = bv.play(); if (pq && pq.catch) pq.catch(function () {}); } }
+    if (bgCtl) bgCtl.sync();
   };
   if (fab && panel) {
     fab.addEventListener("click", function () { var o = panel.classList.toggle("is-open"); fab.setAttribute("aria-expanded", String(o)); });

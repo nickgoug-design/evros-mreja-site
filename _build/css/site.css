@@ -281,10 +281,15 @@ main{overflow-x:clip}
 .ps-theme-btn:hover,.ps-theme-btn[aria-pressed=true]{background:var(--sky);color:var(--navy)}
 .ps-contact__actions{display:flex;flex-wrap:wrap;gap:var(--space-3);margin:var(--space-4) 0}
 
-/* Βίντεο φόντου σε όλη τη σελίδα: σταθερό πίσω από τις ενότητες, ξεθωριασμένο με veil */
-.ps-pagebg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:var(--surface-000)}
-.ps-pagebg video{width:100%;height:100%;object-fit:cover}
-.ps-pagebg::after{content:"";position:absolute;inset:0;background:color-mix(in srgb,var(--surface-000) 86%,transparent)}
-html[data-theme="dark"] .ps-pagebg::after{background:color-mix(in srgb,var(--surface-000) 90%,transparent)}
-.ps-section--alt{background:color-mix(in srgb,var(--surface-200) 60%,transparent)}
+/* Φόντο σε όλη τη σελίδα: το ίδιο slideshow (βίντεο + φωτογραφίες) σταθερό πίσω από τις ενότητες, ξεθωριασμένο με veil */
+.ps-pagebg{position:fixed;top:0;right:0;bottom:0;left:0;z-index:-1;overflow:hidden;background:var(--surface-000)}
+.ps-pagebg__slide{position:absolute;top:0;right:0;bottom:0;left:0;opacity:0;transition:opacity 1.8s ease}
+.ps-pagebg__slide.is-active{opacity:1}
+.ps-pagebg video,.ps-pagebg img{width:100%;height:100%;object-fit:cover;display:block}
+.ps-pagebg__slide.is-active img{animation:ps-kenburns 16s ease-out forwards}
+html.no-motion .ps-pagebg__slide img{animation:none}
+.ps-pagebg::after{content:"";position:absolute;top:0;right:0;bottom:0;left:0;background:var(--surface-000);opacity:.86}
+html[data-theme="dark"] .ps-pagebg::after{opacity:.9}
+.ps-section--alt{background:var(--surface-200)}
+@supports (background:color-mix(in srgb,red,blue)){.ps-section--alt{background:color-mix(in srgb,var(--surface-200) 60%,transparent)}}
 .ps-header{background:var(--surface-000)}
