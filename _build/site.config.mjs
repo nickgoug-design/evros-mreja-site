@@ -26,6 +26,7 @@ export default {
   // geo / openingHours / address.postalCode: ΛΕΙΠΟΥΝ (δεν επινοούνται) — προστίθενται εδώ όταν δοθούν.
   social: [
     { type: "facebook", href: "https://www.facebook.com/share/17xY3fURaH/" },
+    { type: "instagram", href: "https://www.instagram.com/normasagr/" },
     { type: "youtube", href: "https://www.youtube.com/@NORMASAEVROSWIRES" },
     { type: "linkedin", href: "https://www.linkedin.com/in/normawire" },
   ],
