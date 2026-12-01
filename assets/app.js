@@ -197,12 +197,10 @@
       var d = { name: form.name.value.trim(), contact: form.contact.value.trim(), message: form.message.value.trim(), website: form.website.value, lang: PS.lang };
       msg.className = "ps-form__msg"; fb.classList.remove("is-on");
       if (!d.name || !d.contact || !d.message || !form.consent.checked) { msg.textContent = T.formReq; msg.classList.add("err"); return; }
-      btn.disabled = true; msg.textContent = T.formSending;
-      fetch("/api/contact", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(d) })
-        .then(function (r) { if (!r.ok) throw new Error("x"); return r.json(); })
-        .then(function () { msg.textContent = T.formOk; msg.classList.add("ok"); form.reset(); })
-        .catch(function () { msg.textContent = T.formErr; msg.classList.add("err"); buildFallback(d); })
-        .then(function () { btn.disabled = false; });
+      if (d.website) return;
+      buildFallback(d);
+      msg.textContent = T.formMailto || ""; msg.classList.add("ok");
+      var m = $(".ps-fallback a", form); if (m) window.location.href = m.href;
     });
   }
 

@@ -10,13 +10,10 @@
     "not_found_handling": "404-page",
     "run_worker_first": true
   },
-  // Φόρμα επικοινωνίας: Cloudflare Email Service. Ο παραλήπτης (destination_address) πρέπει να επαληθευτεί στο Email Routing.
-  "send_email": [{ "name": "SEND_EMAIL", "destination_address": "vasilis.apostolov@gmail.com" }],
+  // Η φόρμα ανοίγει το email του επισκέπτη (mailto) — δεν χρειάζεται email service.
   "vars": {
     "SITE_NAME": "NORMA S.A.",
     "LANGS": "bg,en",
-    "DEFAULT_LANG": "bg",
-    "MAIL_FROM": "no-reply@evros-mreja.com",
-    "MAIL_TO": "vasilis.apostolov@gmail.com"
+    "DEFAULT_LANG": "bg"
   }
 }
