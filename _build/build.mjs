@@ -162,7 +162,7 @@ function footer(lang) {
     <div><h4>${esc(u.footerContact)}</h4><ul><li><a href="tel:${c.phoneTel}">${esc(c.phone)}</a></li><li><a href="mailto:${c.email}">${esc(c.email)}</a></li></ul></div>
     <div><h4>${esc(u.footerFollow)}</h4><div class="ps-socials" style="margin-top:0">${socialLinks()}</div></div>
   </div>
-  <div class="ps-footer__bottom"><span>© ${new Date().getFullYear()} ${esc(cfg.legal[lang])}. ${esc(u.rights)}</span><span>${L.map((l) => `<a href="${route(pageOfFooter, l)}" hreflang="${hreflangOf(l)}" lang="${l}">${ui[l].langShort}</a>`).join(" · ")}</span></div>
+  <div class="ps-footer__bottom"><span>© ${new Date().getFullYear()} ${esc(cfg.legal[lang])}${/\.$/.test(cfg.legal[lang]) ? "" : "."} ${esc(u.rights)}</span><span>${L.map((l) => `<a href="${route(pageOfFooter, l)}" hreflang="${hreflangOf(l)}" lang="${l}">${ui[l].langShort}</a>`).join(" · ")}</span></div>
 </div></footer>`;
 }
 let pageOfFooter = "home";

@@ -323,3 +323,6 @@ html[data-theme="dark"] .ps-pagebg::after{opacity:.9}
 @media (max-width:600px){.ps-cat{padding:var(--space-3)}.ps-cat h2{font-size:22px;line-height:28px}}
 .ps-catnav__title{white-space:normal;overflow-wrap:anywhere;hyphens:auto}
 @media (max-width:900px){.ps-catnav li{width:128px}.ps-catnav__title{font-size:13px;line-height:17px}}
+
+/* keep footer content clear of the floating a11y button on phones */
+@media (max-width:900px){.ps-footer{padding-bottom:calc(var(--space-8) + 88px)}}
