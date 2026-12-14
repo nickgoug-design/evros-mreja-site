@@ -5,7 +5,6 @@
   "title": "Welded Wire Mesh",
   "desc": "Electrowelded wire mesh in rolls - full range of mesh sizes, heights and wire diameters.",
   "images": [
-   "product-04",
    "pontarista-1",
    "pontarista-2",
    "pontarista-3",
@@ -277,6 +276,72 @@
      [
       "Heights",
       "1.00 – 1.20 – 1.50 – 1.80 – 2.00 m"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "code": "17",
+  "groupKey": "mesh",
+  "title": "Galvanized Welded Rabbit Wire „THRAKI“ (Κουνελόσυρμα)",
+  "tagline": "Galvanized welded rabbit wire mesh in 25 m rolls, 12×25 and 25×25 mm openings, for cages, coops and light fencing.",
+  "desc": "Galvanized welded rabbit wire mesh No 10 (Ø 1.50 mm) in 25 m rolls, two mesh sizes and seven heights.",
+  "images": [
+   "kounelosyrma-1",
+   "kounelosyrma-2",
+   "kounelosyrma-3"
+  ],
+  "variants": [
+   {
+    "name": "No 10 – Ø 1.50 mm – Mesh 12×25",
+    "subtitle": "Galvanized, 25 m roll",
+    "specs": [
+     [
+      "Mesh",
+      "12×25 mm"
+     ],
+     [
+      "Wire",
+      "Ø 1.50 mm"
+     ],
+     [
+      "Roll length",
+      "25 m"
+     ],
+     [
+      "Heights (m)",
+      "0,40 – 0,50 – 0,60 – 0,80 – 1,00 – 1,20 – 1,50"
+     ],
+     [
+      "Roll area (m²)",
+      "10 – 12,5 – 15 – 20 – 25 – 30 – 37,5"
+     ]
+    ]
+   },
+   {
+    "name": "No 10 – Ø 1.50 mm – Mesh 25×25",
+    "subtitle": "Galvanized, 25 m roll",
+    "specs": [
+     [
+      "Mesh",
+      "25×25 mm"
+     ],
+     [
+      "Wire",
+      "Ø 1.50 mm"
+     ],
+     [
+      "Roll length",
+      "25 m"
+     ],
+     [
+      "Heights (m)",
+      "0,40 – 0,50 – 0,60 – 0,80 – 1,00 – 1,20 – 1,50"
+     ],
+     [
+      "Roll area (m²)",
+      "10 – 12,5 – 15 – 20 – 25 – 30 – 37,5"
      ]
     ]
    }
